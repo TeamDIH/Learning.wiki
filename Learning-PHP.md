@@ -15,3 +15,9 @@
 * **"rtrim"** remove all the spaces in the right. 
 
 # Operators in PHP!
+* **Arithmetic Operators** ('+','-','*','/','%','**').
+* **Assignment Operators**
+*
+*
+*
+*
