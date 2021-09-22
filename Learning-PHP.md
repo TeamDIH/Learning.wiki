@@ -16,8 +16,10 @@
 
 # Operators in PHP!
 * **Arithmetic Operators** ('+','-','*','/','%','**').
-* **Assignment Operators**
-*
-*
-*
-*
+* **Assignment Operators** (=,+=,-=,*=,/=,%=).
+* **Comparison operators** (==,===,!=,<>,!==,<,>,<=,>=,<=>).
+* **Increment/Decrement operators** (++$,--$,$++,$--).
+* **Logical operators** (and, or, xor, &&, ||, !).
+* **String operators** ('.','.=').
+* **Array operators** 
+* **Conditional assignment operators**
