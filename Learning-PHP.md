@@ -21,5 +21,4 @@
 * **Increment/Decrement operators** (++$,--$,$++,$--).
 * **Logical operators** (and, or, xor, !).
 * **String operators** ('.','.=').
-* **Array operators** 
-* **Conditional assignment operators**
+* **Array operators** (+, ==, ===, !=, !==).
