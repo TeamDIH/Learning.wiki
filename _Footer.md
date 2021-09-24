@@ -1,1 +1,0 @@
-The various operators and functions Used to perform various operations in PHP
