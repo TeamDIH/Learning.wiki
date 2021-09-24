@@ -22,3 +22,8 @@
 * **Logical operators** (and, or, xor, !).
 * **String operators** ('.','.=').
 * **Array operators** (+, ==, ===, !=, !==).
+
+# Arrays in PHP!
+* Indexed Array. 
+* Associative Array.
+* Sorting Array.
